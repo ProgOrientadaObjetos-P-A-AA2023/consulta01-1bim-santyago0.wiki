@@ -12,3 +12,7 @@ También las clases pueden tener funciones, las cuales llamamos métodos. Estos 
 A la hora de llamar al método no es necesario de poner como argumento "self", ya que Python mismo se encarga de hacerlo por nosotros. De igual manera se pueden agregar más argumentos al método creado, pero con un argumento como mínimo para que no se produzca ningún error a la hora de llamar al método y ejecutar el programa.
 
 ![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-santyago0/assets/116389839/ccc93c1d-5dd4-401a-a853-817aaaa63305)
+
+# Bibliografía
+https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
+https://tutorial.recursospython.com/clases/
