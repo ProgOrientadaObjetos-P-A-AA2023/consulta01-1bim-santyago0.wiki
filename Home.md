@@ -15,6 +15,6 @@ A la hora de llamar al método no es necesario de poner como argumento "self", y
 
 # Bibliografía
 
-Clases. (n.d.). Recursospython.com. Retrieved May 17, 2023, from https://tutorial.recursospython.com/clases/
+\tClases. (n.d.). Recursospython.com. Retrieved May 17, 2023, from https://tutorial.recursospython.com/clases/
 
-Programacion en Castellano, S. L. (n.d.). C�mo funcionan las clases y objetos en Python. Retrieved May 17, 2023, from https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
+\tProgramacion en Castellano, S. L. (n.d.). C�mo funcionan las clases y objetos en Python. Retrieved May 17, 2023, from https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
