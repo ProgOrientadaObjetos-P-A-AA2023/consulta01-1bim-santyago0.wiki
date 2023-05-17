@@ -1,8 +1,9 @@
 # CLASES - MÉTODOS EN PYTHON
-En Python como en otros lenguajes de programación las clases son un tipo de dato definido por nosotros los programadores; podemos definir un dato de tipo Colegio, de tipo Profesor o de tipo Alumno.
 
-Las clases se crean con la palabra reservada "class" seguido de un nombre para la clase, este nombre puede se lo damos nosotros y puede ser cualquiera, pero siempre siguiendo las mismas reglas que los nombres de las variables en Python; y además empezando con la primera letra en mayúscula.
+En Python como en otros lenguajes de programación, las clases son un tipo de dato definido por nosotros, los programadores; de esta manera podemos crear datos de tipo Colegio, de tipo Profesor o de tipo Alumno.
 
-También las clases pueden tener funciones, las cuales llamamos métodos. Estos métodos tienen que estar dentro de la clase creada, y para definirlos se utiliza la palabra reservada "def". Todos los métodos definidos tienen que tener al menos un argumento, que se lo suele llamar "self", que se refiere a una instancia de la clase.
+Las clases se crean con la palabra reservada "class" seguido de un nombre para la clase, este nombre se lo damos nosotros y puede ser cualquiera, pero siempre teniendo en cuenta las mismas reglas que se utilizan para dar los nombres de las variables en Python; y además empezando con la primera letra en mayúscula.
 
-A la hora de llamar al método no es necesario de pasar self como argumento, ya que Python mismo se encarga de hacerlo por nosotros. De igual manera se puede agregar más argumentos al método creado, pero con un argumento como mínimo para que no se produzca ningún error a la hora de ejecutar el programa.
+También las clases pueden tener funciones, las cuales llamamos métodos. Estos métodos tienen que estar dentro de la clase creada (para que pertenezcan a esa clase), y para definirlos se utiliza la palabra reservada "def", seguido de un nombre para el método; de igual manera sigue las reglas para nombrar variables. Todos los métodos definidos tienen que tener al menos un argumento, que se lo suele llamar "self", que se refiere a una instancia de la clase.
+
+A la hora de llamar al método no es necesario de poner como argumento "self", ya que Python mismo se encarga de hacerlo por nosotros. De igual manera se pueden agregar más argumentos al método creado, pero con un argumento como mínimo para que no se produzca ningún error a la hora de llamar al método y ejecutar el programa.
