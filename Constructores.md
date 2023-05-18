@@ -8,3 +8,5 @@ Pero si es necesario para indicarle a Python que cuando se instancia un objeto a
 * El método __init__ no retorna datos. Cuando decimos que no retorna ningún dato significa que a diferencia de otros métodos este no puede retornar valores luego de ejecutado.
 * Este método es llamado automáticamente al instanciar un objeto a la clase que tenga el constructor por lo que su uso es muy común y practico.
 * A diferencia de otros lenguajes, en los que está permitido implementar más de un constructor, en Python solo se puede definir un constructor
+
+![image](https://github.com/ProgOrientadaObjetos-P-A-AA2023/consulta01-1bim-santyago0/assets/116389839/b0152f05-e1d1-46a6-ba88-0d66430734b7)
