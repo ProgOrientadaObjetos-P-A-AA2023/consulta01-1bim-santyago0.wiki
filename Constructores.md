@@ -1,2 +1,10 @@
 # CONSTRUCTORES EN PYTHON
 
+Existe otro tipo de método que se puede añadir a una clase, el método constructor, este es el mas importante; su nombre hace referencia a inicializar los atributos del objeto creado a partir de la clase que lo posea. Este método no es necesario que exista dentro de una clase. Establece, como en los otros métodos, el parámetro self, y también se pueden especificar otros parámetros siguiendo las mismas reglas que cualquier otra función.
+
+Pero si es necesario para indicarle a Python que cuando se instancia un objeto a dicha clase, debe asignarle los argumentos que le demos en el momento de la instancia.
+
+* Este método se escribe “__init__” . Una clase que posea este método creara el objeto con los argumentos para los atributos que se pasen al momento de la instancia.
+* El método __init__ no retorna datos. Cuando decimos que no retorna ningún dato significa que a diferencia de otros métodos este no puede retornar valores luego de ejecutado.
+* Este método es llamado automáticamente al instanciar un objeto a la clase que tenga el constructor por lo que su uso es muy común y practico.
+* A diferencia de otros lenguajes, en los que está permitido implementar más de un constructor, en Python solo se puede definir un constructor
